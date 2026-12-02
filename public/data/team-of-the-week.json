@@ -1,101 +1,101 @@
 [
   {
-    "id": 31191,
-    "name": "D. Thiam",
-    "teamName": "Monza",
+    "id": 138804,
+    "name": "M. Kovář",
+    "teamName": "PSV Eindhoven",
     "position": "Goalkeeper",
-    "photo": "https://media.api-sports.io/football/players/31191.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/1579.png",
-    "score": 98.3
+    "photo": "https://media.api-sports.io/football/players/138804.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/197.png",
+    "score": 104.4
   },
   {
-    "id": 106725,
-    "name": "K. Lewis-Potter",
-    "teamName": "Brentford",
+    "id": 1821,
+    "name": "F. Kostić",
+    "teamName": "PSV Eindhoven",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/106725.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/55.png",
-    "score": 106
+    "photo": "https://media.api-sports.io/football/players/1821.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/197.png",
+    "score": 91.6
   },
   {
-    "id": 390002,
-    "name": "M. Chávez",
-    "teamName": "AZ Alkmaar",
+    "id": 203132,
+    "name": "J. ter Horst",
+    "teamName": "SC Paderborn 07",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/390002.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/201.png",
-    "score": 102.8
+    "photo": "https://media.api-sports.io/football/players/203132.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/185.png",
+    "score": 88.8
   },
   {
-    "id": 342063,
-    "name": "D. Coppola",
-    "teamName": "Paris FC",
+    "id": 350857,
+    "name": "O. Provstgaard",
+    "teamName": "Lazio",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/342063.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/114.png",
-    "score": 100.75
+    "photo": "https://media.api-sports.io/football/players/350857.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/487.png",
+    "score": 87.95
   },
   {
-    "id": 197448,
-    "name": "Yan Couto",
-    "teamName": "Como",
+    "id": 284359,
+    "name": "Justin Quincy Hubner",
+    "teamName": "Fortuna Sittard",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/197448.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/895.png",
-    "score": 96.15
+    "photo": "https://media.api-sports.io/football/players/284359.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/205.png",
+    "score": 87.6
   },
   {
-    "id": 345388,
-    "name": "Afonso Moreira",
-    "teamName": "Bayer Leverkusen",
+    "id": 328235,
+    "name": "S. Marino",
+    "teamName": "SC Paderborn 07",
     "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/345388.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/168.png",
-    "score": 121.15
+    "photo": "https://media.api-sports.io/football/players/328235.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/185.png",
+    "score": 119.55
   },
   {
-    "id": 25321,
-    "name": "D. Klaassen",
-    "teamName": "Ajax",
-    "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/25321.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/194.png",
-    "score": 121.05
-  },
-  {
-    "id": 48389,
-    "name": "N. Okafor",
+    "id": 18901,
+    "name": "S. Longstaff",
     "teamName": "Leeds",
     "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/48389.png",
+    "photo": "https://media.api-sports.io/football/players/18901.png",
     "teamLogo": "https://media.api-sports.io/football/teams/63.png",
-    "score": 108.85
+    "score": 117.95
   },
   {
-    "id": 249,
-    "name": "D. Malen",
-    "teamName": "AS Roma",
-    "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/249.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/497.png",
-    "score": 130.8
+    "id": 18784,
+    "name": "J. Maddison",
+    "teamName": "Tottenham",
+    "position": "Midfielder",
+    "photo": "https://media.api-sports.io/football/players/18784.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/47.png",
+    "score": 109.1
   },
   {
-    "id": 345808,
-    "name": "F. Esposito",
-    "teamName": "Inter",
+    "id": 277191,
+    "name": "A. Sima",
+    "teamName": "Lens",
     "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/345808.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/505.png",
-    "score": 116.4
+    "photo": "https://media.api-sports.io/football/players/277191.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/116.png",
+    "score": 137.05
   },
   {
-    "id": 338840,
-    "name": "R. Daal",
-    "teamName": "AZ Alkmaar",
+    "id": 1496,
+    "name": "Raphinha",
+    "teamName": "Barcelona",
     "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/338840.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/201.png",
-    "score": 111.4
+    "photo": "https://media.api-sports.io/football/players/1496.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/529.png",
+    "score": 122.8
+  },
+  {
+    "id": 25242,
+    "name": "M. Bülter",
+    "teamName": "1. FC Köln",
+    "position": "Forward",
+    "photo": "https://media.api-sports.io/football/players/25242.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/192.png",
+    "score": 121.85
   }
 ]
