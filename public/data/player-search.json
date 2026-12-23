@@ -450,6 +450,16 @@
     "searchText": "a. bulatović lens ligue 1 midfielder france montenegro"
   },
   {
+    "id": 675708,
+    "name": "A. Ca",
+    "teamName": "Newcastle",
+    "teamLogo": "https://media.api-sports.io/football/teams/34.png",
+    "leagueName": "Premier League",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/675708.png",
+    "searchText": "a. ca newcastle premier league attacker england"
+  },
+  {
     "id": 567695,
     "name": "A. Cabral",
     "teamName": "Benfica",
@@ -948,6 +958,16 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/153430.png",
     "searchText": "a. elanga newcastle premier league midfielder england sweden"
+  },
+  {
+    "id": 321746,
+    "name": "A. Engwanda",
+    "teamName": "Utrecht",
+    "teamLogo": "https://media.api-sports.io/football/teams/207.png",
+    "leagueName": "Eredivisie",
+    "position": "Midfielder",
+    "photo": "https://media.api-sports.io/football/players/321746.png",
+    "searchText": "a. engwanda utrecht eredivisie midfielder netherlands belgium"
   },
   {
     "id": 162463,
@@ -1775,9 +1795,9 @@
     "teamName": "Ipswich",
     "teamLogo": "https://media.api-sports.io/football/teams/57.png",
     "leagueName": "Premier League",
-    "position": "Attacker",
+    "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/286349.png",
-    "searchText": "a. mehmeti ipswich premier league attacker england"
+    "searchText": "a. mehmeti ipswich premier league midfielder england albania"
   },
   {
     "id": 313937,
@@ -3197,7 +3217,7 @@
     "leagueName": "La Liga",
     "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/439293.png",
-    "searchText": "adam boayar elche la liga attacker spain"
+    "searchText": "adam boayar elche la liga attacker spain morocco"
   },
   {
     "id": 689071,
@@ -3340,16 +3360,6 @@
     "searchText": "adrian perez sevilla la liga attacker spain"
   },
   {
-    "id": 631889,
-    "name": "Adrián Riquelme",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/631889.png",
-    "searchText": "adrián riquelme getafe la liga midfielder spain"
-  },
-  {
     "id": 505604,
     "name": "Afonso Assis",
     "teamName": "Moreirense",
@@ -3418,16 +3428,6 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/67939.png",
     "searchText": "aimar oroz osasuna la liga midfielder spain spain"
-  },
-  {
-    "id": 452308,
-    "name": "Aitor Crespo",
-    "teamName": "Racing Santander",
-    "teamLogo": "https://media.api-sports.io/football/teams/4665.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/452308.png",
-    "searchText": "aitor crespo racing santander la liga defender spain"
   },
   {
     "id": 47448,
@@ -3940,16 +3940,6 @@
     "searchText": "álvaro fidalgo real betis la liga midfielder spain spain"
   },
   {
-    "id": 678043,
-    "name": "Alvaro Fraga",
-    "teamName": "Deportivo La Coruna",
-    "teamLogo": "https://media.api-sports.io/football/teams/544.png",
-    "leagueName": "La Liga",
-    "position": "Attacker",
-    "photo": "https://media.api-sports.io/football/players/678043.png",
-    "searchText": "alvaro fraga deportivo la coruna la liga attacker spain"
-  },
-  {
     "id": 47543,
     "name": "Álvaro García",
     "teamName": "Rayo Vallecano",
@@ -3958,16 +3948,6 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/47543.png",
     "searchText": "álvaro garcía rayo vallecano la liga midfielder spain spain"
-  },
-  {
-    "id": 671625,
-    "name": "Alvaro Gutierrez",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/671625.png",
-    "searchText": "alvaro gutierrez getafe la liga midfielder spain"
   },
   {
     "id": 181685,
@@ -6700,16 +6680,6 @@
     "searchText": "c. rushworth coventry premier league goalkeeper england england"
   },
   {
-    "id": 584463,
-    "name": "C. Sanchez",
-    "teamName": "Racing Santander",
-    "teamLogo": "https://media.api-sports.io/football/teams/4665.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/584463.png",
-    "searchText": "c. sanchez racing santander la liga defender spain"
-  },
-  {
     "id": 309766,
     "name": "C. Setford",
     "teamName": "Ajax",
@@ -7145,9 +7115,9 @@
     "teamName": "Getafe",
     "teamLogo": "https://media.api-sports.io/football/teams/546.png",
     "leagueName": "La Liga",
-    "position": "Midfielder",
+    "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/403554.png",
-    "searchText": "christantus uche getafe la liga midfielder spain"
+    "searchText": "christantus uche getafe la liga attacker spain"
   },
   {
     "id": 505295,
@@ -7278,16 +7248,6 @@
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/30776.png",
     "searchText": "cristian romero atletico madrid la liga defender spain argentina"
-  },
-  {
-    "id": 427182,
-    "name": "Curro Burgos",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/427182.png",
-    "searchText": "curro burgos getafe la liga defender spain spain"
   },
   {
     "id": 431149,
@@ -7548,6 +7508,16 @@
     "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/297304.png",
     "searchText": "d. camara alverca primeira liga attacker portugal mauritania"
+  },
+  {
+    "id": 69414,
+    "name": "D. Casey",
+    "teamName": "Fulham",
+    "teamLogo": "https://media.api-sports.io/football/teams/36.png",
+    "leagueName": "Premier League",
+    "position": "Midfielder",
+    "photo": "https://media.api-sports.io/football/players/69414.png",
+    "searchText": "d. casey fulham premier league midfielder england republic of ireland"
   },
   {
     "id": 1852,
@@ -10320,6 +10290,16 @@
     "searchText": "e. mason-clark coventry premier league midfielder england england"
   },
   {
+    "id": 340710,
+    "name": "E. Mastoras",
+    "teamName": "AZ Alkmaar",
+    "teamLogo": "https://media.api-sports.io/football/teams/201.png",
+    "leagueName": "Eredivisie",
+    "position": "Midfielder",
+    "photo": "https://media.api-sports.io/football/players/340710.png",
+    "searchText": "e. mastoras az alkmaar eredivisie midfielder netherlands netherlands"
+  },
+  {
     "id": 304582,
     "name": "E. Maurin",
     "teamName": "Casa Pia",
@@ -10750,16 +10730,6 @@
     "searchText": "e. zhegrova juventus serie a attacker italy kosovo"
   },
   {
-    "id": 671518,
-    "name": "Ebrahima Drammeh",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/671518.png",
-    "searchText": "ebrahima drammeh getafe la liga midfielder spain gambia"
-  },
-  {
     "id": 636445,
     "name": "Eddy Doue",
     "teamName": "Estrela",
@@ -10798,6 +10768,16 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/10097.png",
     "searchText": "éderson atalanta serie a midfielder italy brazil"
+  },
+  {
+    "id": 664829,
+    "name": "Edgar Antunes",
+    "teamName": "Santa Clara",
+    "teamLogo": "https://media.api-sports.io/football/teams/227.png",
+    "leagueName": "Primeira Liga",
+    "position": "Defender",
+    "photo": "https://media.api-sports.io/football/players/664829.png",
+    "searchText": "edgar antunes santa clara primeira liga defender portugal"
   },
   {
     "id": 46799,
@@ -10950,6 +10930,16 @@
     "searchText": "enguerrand bouard nice ligue 1 attacker france"
   },
   {
+    "id": 679439,
+    "name": "Enisio Carneiro",
+    "teamName": "Estac Troyes",
+    "teamLogo": "https://media.api-sports.io/football/teams/110.png",
+    "leagueName": "Ligue 1",
+    "position": "Defender",
+    "photo": "https://media.api-sports.io/football/players/679439.png",
+    "searchText": "enisio carneiro estac troyes ligue 1 defender france"
+  },
+  {
     "id": 380492,
     "name": "Eric Emanuel da Silva Moreira",
     "teamName": "Excelsior",
@@ -11037,7 +11027,7 @@
     "leagueName": "Bundesliga",
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/26319.png",
-    "searchText": "f. agu werder bremen bundesliga defender germany"
+    "searchText": "f. agu werder bremen bundesliga defender germany germany"
   },
   {
     "id": 202501,
@@ -11288,16 +11278,6 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/585704.png",
     "searchText": "f. fleck borussia mönchengladbach bundesliga midfielder germany"
-  },
-  {
-    "id": 568237,
-    "name": "F. Fons",
-    "teamName": "Deportivo La Coruna",
-    "teamLogo": "https://media.api-sports.io/football/teams/544.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/568237.png",
-    "searchText": "f. fons deportivo la coruna la liga defender spain"
   },
   {
     "id": 18932,
@@ -12197,7 +12177,7 @@
     "leagueName": "Bundesliga",
     "position": "Goalkeeper",
     "photo": "https://media.api-sports.io/football/players/416268.png",
-    "searchText": "fernando dickes hamburger sv bundesliga goalkeeper germany"
+    "searchText": "fernando dickes hamburger sv bundesliga goalkeeper germany germany"
   },
   {
     "id": 162495,
@@ -12558,6 +12538,16 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/408854.png",
     "searchText": "g. besselink twente eredivisie midfielder netherlands netherlands"
+  },
+  {
+    "id": 37280,
+    "name": "G. Bijl",
+    "teamName": "Excelsior",
+    "teamLogo": "https://media.api-sports.io/football/teams/196.png",
+    "leagueName": "Eredivisie",
+    "position": "Defender",
+    "photo": "https://media.api-sports.io/football/players/37280.png",
+    "searchText": "g. bijl excelsior eredivisie defender netherlands netherlands"
   },
   {
     "id": 548809,
@@ -13680,16 +13670,6 @@
     "searchText": "gerard moreno villarreal la liga attacker spain spain"
   },
   {
-    "id": 672029,
-    "name": "German Mesonero",
-    "teamName": "Racing Santander",
-    "teamLogo": "https://media.api-sports.io/football/teams/4665.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/672029.png",
-    "searchText": "german mesonero racing santander la liga defender spain"
-  },
-  {
     "id": 105015,
     "name": "Germán Parreño",
     "teamName": "Deportivo La Coruna",
@@ -14488,6 +14468,16 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/881.png",
     "searchText": "h. nicolussi parma serie a midfielder italy italy"
+  },
+  {
+    "id": 629323,
+    "name": "H. Perez",
+    "teamName": "Racing Santander",
+    "teamLogo": "https://media.api-sports.io/football/teams/4665.png",
+    "leagueName": "La Liga",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/629323.png",
+    "searchText": "h. perez racing santander la liga attacker spain"
   },
   {
     "id": 200078,
@@ -17067,7 +17057,7 @@
     "leagueName": "Bundesliga",
     "position": "Goalkeeper",
     "photo": "https://media.api-sports.io/football/players/26291.png",
-    "searchText": "j. grahl eintracht frankfurt bundesliga goalkeeper germany"
+    "searchText": "j. grahl eintracht frankfurt bundesliga goalkeeper germany germany"
   },
   {
     "id": 19187,
@@ -18700,6 +18690,16 @@
     "searchText": "j. vinarčík arouca primeira liga goalkeeper portugal slovakia"
   },
   {
+    "id": 668673,
+    "name": "J. von Diczelski",
+    "teamName": "Hamburger SV",
+    "teamLogo": "https://media.api-sports.io/football/teams/175.png",
+    "leagueName": "Bundesliga",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/668673.png",
+    "searchText": "j. von diczelski hamburger sv bundesliga attacker germany"
+  },
+  {
     "id": 362766,
     "name": "J. Whittaker",
     "teamName": "Sunderland",
@@ -18707,7 +18707,7 @@
     "leagueName": "Premier League",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/362766.png",
-    "searchText": "j. whittaker sunderland premier league midfielder england"
+    "searchText": "j. whittaker sunderland premier league midfielder england england"
   },
   {
     "id": 1463,
@@ -19080,16 +19080,6 @@
     "searchText": "jerolldino armantrading az alkmaar eredivisie midfielder netherlands netherlands"
   },
   {
-    "id": 345967,
-    "name": "Jesús",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/345967.png",
-    "searchText": "jesús getafe la liga midfielder spain spain"
-  },
-  {
     "id": 182181,
     "name": "Jesús Areso",
     "teamName": "Athletic Club",
@@ -19400,16 +19390,6 @@
     "searchText": "joão veloso moreirense primeira liga midfielder portugal portugal"
   },
   {
-    "id": 505579,
-    "name": "João Vitor",
-    "teamName": "Le Mans",
-    "teamLogo": "https://media.api-sports.io/football/teams/1298.png",
-    "leagueName": "Ligue 1",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/505579.png",
-    "searchText": "joão vitor le mans ligue 1 defender france"
-  },
-  {
     "id": 60,
     "name": "Joaquín Muñoz",
     "teamName": "Malaga",
@@ -19710,16 +19690,6 @@
     "searchText": "jorge herrando osasuna la liga defender spain spain"
   },
   {
-    "id": 625636,
-    "name": "Jorge Montes",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/625636.png",
-    "searchText": "jorge montes getafe la liga defender spain"
-  },
-  {
     "id": 482469,
     "name": "Jorge Salinas",
     "teamName": "Racing Santander",
@@ -19828,16 +19798,6 @@
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/458197.png",
     "searchText": "josé silva gil vicente primeira liga defender portugal portugal"
-  },
-  {
-    "id": 333369,
-    "name": "Joselu",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Attacker",
-    "photo": "https://media.api-sports.io/football/players/333369.png",
-    "searchText": "joselu getafe la liga attacker spain spain"
   },
   {
     "id": 46988,
@@ -20168,6 +20128,16 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/559263.png",
     "searchText": "k. badori bologna serie a midfielder italy"
+  },
+  {
+    "id": 454766,
+    "name": "K. Baruti",
+    "teamName": "Estoril",
+    "teamLogo": "https://media.api-sports.io/football/teams/230.png",
+    "leagueName": "Primeira Liga",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/454766.png",
+    "searchText": "k. baruti estoril primeira liga attacker portugal france"
   },
   {
     "id": 520840,
@@ -21957,7 +21927,7 @@
     "leagueName": "Bundesliga",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/455332.png",
-    "searchText": "l. engelns 1899 hoffenheim bundesliga midfielder germany"
+    "searchText": "l. engelns 1899 hoffenheim bundesliga midfielder germany germany"
   },
   {
     "id": 561032,
@@ -22847,7 +22817,7 @@
     "leagueName": "Bundesliga",
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/26376.png",
-    "searchText": "l. schweers borussia mönchengladbach bundesliga defender germany"
+    "searchText": "l. schweers borussia mönchengladbach bundesliga defender germany germany"
   },
   {
     "id": 337934,
@@ -23397,7 +23367,7 @@
     "leagueName": "Serie A",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/420715.png",
-    "searchText": "leonardo bovo inter serie a midfielder italy"
+    "searchText": "leonardo bovo inter serie a midfielder italy italy"
   },
   {
     "id": 631027,
@@ -25088,16 +25058,6 @@
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/161907.png",
     "searchText": "m. gusto chelsea premier league midfielder england france"
-  },
-  {
-    "id": 407302,
-    "name": "M. Hamdoune",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/407302.png",
-    "searchText": "m. hamdoune getafe la liga defender spain morocco"
   },
   {
     "id": 334331,
@@ -28220,16 +28180,6 @@
     "searchText": "miodrag pivaš newcastle premier league defender england serbia"
   },
   {
-    "id": 681461,
-    "name": "Moha Achraf",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Attacker",
-    "photo": "https://media.api-sports.io/football/players/681461.png",
-    "searchText": "moha achraf getafe la liga attacker spain"
-  },
-  {
     "id": 633948,
     "name": "Mohamed Abdalla",
     "teamName": "Ajax",
@@ -29750,6 +29700,26 @@
     "searchText": "n. woltemade juventus serie a attacker italy germany"
   },
   {
+    "id": 697668,
+    "name": "N. Yacobi",
+    "teamName": "1. FC Köln",
+    "teamLogo": "https://media.api-sports.io/football/teams/192.png",
+    "leagueName": "Bundesliga",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/697668.png",
+    "searchText": "n. yacobi 1. fc köln bundesliga attacker germany"
+  },
+  {
+    "id": 608317,
+    "name": "N. Yacobi",
+    "teamName": "1. FC Köln",
+    "teamLogo": "https://media.api-sports.io/football/teams/192.png",
+    "leagueName": "Bundesliga",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/608317.png",
+    "searchText": "n. yacobi 1. fc köln bundesliga attacker germany"
+  },
+  {
     "id": 203474,
     "name": "N. Zalewski",
     "teamName": "Atalanta",
@@ -29905,9 +29875,9 @@
     "teamName": "Twente",
     "teamLogo": "https://media.api-sports.io/football/teams/415.png",
     "leagueName": "Eredivisie",
-    "position": "Midfielder",
+    "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/639073.png",
-    "searchText": "nigel groenewald twente eredivisie midfielder netherlands"
+    "searchText": "nigel groenewald twente eredivisie attacker netherlands"
   },
   {
     "id": 595794,
@@ -33137,7 +33107,7 @@
     "leagueName": "Premier League",
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/402331.png",
-    "searchText": "r. munro manchester united premier league defender england"
+    "searchText": "r. munro manchester united premier league defender england england"
   },
   {
     "id": 456882,
@@ -35365,9 +35335,9 @@
     "teamName": "Manchester United",
     "teamLogo": "https://media.api-sports.io/football/teams/33.png",
     "leagueName": "Premier League",
-    "position": "Goalkeeper",
+    "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/162511.png",
-    "searchText": "s. lammens manchester united premier league goalkeeper england belgium"
+    "searchText": "s. lammens manchester united premier league midfielder england belgium"
   },
   {
     "id": 36987,
@@ -36247,7 +36217,7 @@
     "leagueName": "Primeira Liga",
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/490740.png",
-    "searchText": "salvador blopa sporting cp primeira liga defender portugal"
+    "searchText": "salvador blopa sporting cp primeira liga defender portugal portugal"
   },
   {
     "id": 393198,
@@ -36357,7 +36327,7 @@
     "leagueName": "Primeira Liga",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/521169.png",
-    "searchText": "santiago serra estrela primeira liga midfielder portugal portugal"
+    "searchText": "santiago serra estrela primeira liga midfielder portugal"
   },
   {
     "id": 44594,
@@ -37038,6 +37008,16 @@
     "position": "Defender",
     "photo": "https://media.api-sports.io/football/players/8474.png",
     "searchText": "t. de smet paris fc ligue 1 defender france belgium"
+  },
+  {
+    "id": 610515,
+    "name": "T. de Wit",
+    "teamName": "AZ Alkmaar",
+    "teamLogo": "https://media.api-sports.io/football/teams/201.png",
+    "leagueName": "Eredivisie",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/610515.png",
+    "searchText": "t. de wit az alkmaar eredivisie attacker netherlands"
   },
   {
     "id": 686106,
@@ -38890,16 +38870,6 @@
     "searchText": "v. koski alaves la liga defender spain finland"
   },
   {
-    "id": 561092,
-    "name": "V. Kysil",
-    "teamName": "Getafe",
-    "teamLogo": "https://media.api-sports.io/football/teams/546.png",
-    "leagueName": "La Liga",
-    "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/561092.png",
-    "searchText": "v. kysil getafe la liga defender spain"
-  },
-  {
     "id": 202976,
     "name": "V. Lässig",
     "teamName": "1899 Hoffenheim",
@@ -40130,6 +40100,16 @@
     "searchText": "y. keitel fc augsburg bundesliga midfielder germany germany"
   },
   {
+    "id": 687189,
+    "name": "Y. Kharbouch",
+    "teamName": "Estac Troyes",
+    "teamLogo": "https://media.api-sports.io/football/teams/110.png",
+    "leagueName": "Ligue 1",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/687189.png",
+    "searchText": "y. kharbouch estac troyes ligue 1 attacker france"
+  },
+  {
     "id": 670610,
     "name": "Y. Khoudda",
     "teamName": "Auxerre",
@@ -40315,9 +40295,9 @@
     "teamName": "Sassuolo",
     "teamLogo": "https://media.api-sports.io/football/teams/488.png",
     "leagueName": "Serie A",
-    "position": "Defender",
+    "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/59513.png",
-    "searchText": "y. paz sassuolo serie a defender italy"
+    "searchText": "y. paz sassuolo serie a midfielder italy"
   },
   {
     "id": 586006,
