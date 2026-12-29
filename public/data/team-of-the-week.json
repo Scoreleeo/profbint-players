@@ -1,101 +1,101 @@
 [
   {
-    "id": 730,
-    "name": "T. Courtois",
-    "teamName": "Real Madrid",
+    "id": 265826,
+    "name": "A. Kinský",
+    "teamName": "Tottenham",
     "position": "Goalkeeper",
-    "photo": "https://media.api-sports.io/football/players/730.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/541.png",
-    "score": 92.3
+    "photo": "https://media.api-sports.io/football/players/265826.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/47.png",
+    "score": 78.8
   },
   {
-    "id": 93060,
-    "name": "Marvin Peersman",
-    "teamName": "Telstar",
+    "id": 2999,
+    "name": "J. Bednarek",
+    "teamName": "FC Porto",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/93060.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/427.png",
-    "score": 93.5
+    "photo": "https://media.api-sports.io/football/players/2999.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/212.png",
+    "score": 87.4
   },
   {
-    "id": 25342,
-    "name": "M. Mittelstädt",
-    "teamName": "VfB Stuttgart",
+    "id": 21998,
+    "name": "A. Disasi",
+    "teamName": "Crystal Palace",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/25342.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/172.png",
-    "score": 92.6
+    "photo": "https://media.api-sports.io/football/players/21998.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/52.png",
+    "score": 83.4
   },
   {
-    "id": 47329,
-    "name": "Adrià Pedrosa",
-    "teamName": "Rayo Vallecano",
+    "id": 100533,
+    "name": "Pedro Pacheco",
+    "teamName": "Santa Clara",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/47329.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/728.png",
-    "score": 91.25
+    "photo": "https://media.api-sports.io/football/players/100533.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/227.png",
+    "score": 81.9
   },
   {
-    "id": 753,
-    "name": "Marcos Llorente",
-    "teamName": "Atletico Madrid",
+    "id": 358166,
+    "name": "Abdoul Ouattara",
+    "teamName": "Ipswich",
     "position": "Defender",
-    "photo": "https://media.api-sports.io/football/players/753.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/530.png",
-    "score": 88.5
+    "photo": "https://media.api-sports.io/football/players/358166.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/57.png",
+    "score": 80.85
   },
   {
-    "id": 18778,
-    "name": "H. Barnes",
-    "teamName": "Newcastle",
+    "id": 266630,
+    "name": "Gabriel Silva",
+    "teamName": "SC Braga",
     "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/18778.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/34.png",
-    "score": 117.5
+    "photo": "https://media.api-sports.io/football/players/266630.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/217.png",
+    "score": 109.4
   },
   {
-    "id": 247,
-    "name": "Cody Gakpo",
-    "teamName": "Liverpool",
+    "id": 305730,
+    "name": "J. Hinshelwood",
+    "teamName": "Brighton",
     "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/247.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/40.png",
-    "score": 116.35
+    "photo": "https://media.api-sports.io/football/players/305730.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/51.png",
+    "score": 106.4
   },
   {
-    "id": 237065,
-    "name": "Óscar Aranda",
-    "teamName": "Famalicao",
+    "id": 404574,
+    "name": "Luís Guilherme",
+    "teamName": "Sporting CP",
     "position": "Midfielder",
-    "photo": "https://media.api-sports.io/football/players/237065.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/242.png",
-    "score": 115.25
+    "photo": "https://media.api-sports.io/football/players/404574.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/228.png",
+    "score": 106.05
   },
   {
-    "id": 1496,
-    "name": "Raphinha",
-    "teamName": "Barcelona",
+    "id": 10329,
+    "name": "João Pedro",
+    "teamName": "Chelsea",
     "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/1496.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/529.png",
-    "score": 118.1
+    "photo": "https://media.api-sports.io/football/players/10329.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/49.png",
+    "score": 120.75
   },
   {
-    "id": 269,
-    "name": "C. Nkunku",
-    "teamName": "RB Leipzig",
+    "id": 372605,
+    "name": "Luis Fernando Santos Oliveira",
+    "teamName": "Santa Clara",
     "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/269.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/173.png",
-    "score": 108.55
+    "photo": "https://media.api-sports.io/football/players/372605.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/227.png",
+    "score": 100.95
   },
   {
-    "id": 278,
-    "name": "Kylian Mbappé",
-    "teamName": "Real Madrid",
+    "id": 1100,
+    "name": "Erling Haaland",
+    "teamName": "Manchester City",
     "position": "Forward",
-    "photo": "https://media.api-sports.io/football/players/278.png",
-    "teamLogo": "https://media.api-sports.io/football/teams/541.png",
-    "score": 107.9
+    "photo": "https://media.api-sports.io/football/players/1100.png",
+    "teamLogo": "https://media.api-sports.io/football/teams/50.png",
+    "score": 98.5
   }
 ]
