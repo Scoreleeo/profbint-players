@@ -1505,9 +1505,9 @@
     "teamName": "Crystal Palace",
     "teamLogo": "https://media.api-sports.io/football/teams/52.png",
     "leagueName": "Premier League",
-    "position": "Attacker",
+    "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/338735.png",
-    "searchText": "a. khalaili crystal palace premier league attacker england israel"
+    "searchText": "a. khalaili crystal palace premier league midfielder england"
   },
   {
     "id": 360114,
@@ -1840,6 +1840,16 @@
     "searchText": "a. meyer borussia dortmund bundesliga goalkeeper germany germany"
   },
   {
+    "id": 319517,
+    "name": "A. Milambo",
+    "teamName": "Brentford",
+    "teamLogo": "https://media.api-sports.io/football/teams/55.png",
+    "leagueName": "Premier League",
+    "position": "Midfielder",
+    "photo": "https://media.api-sports.io/football/players/319517.png",
+    "searchText": "a. milambo brentford premier league midfielder england netherlands"
+  },
+  {
     "id": 333,
     "name": "A. Milik",
     "teamName": "Juventus",
@@ -2067,7 +2077,7 @@
     "leagueName": "Premier League",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/49883.png",
-    "searchText": "a. ömür hull city premier league midfielder england"
+    "searchText": "a. ömür hull city premier league midfielder england türkiye"
   },
   {
     "id": 358600,
@@ -3387,7 +3397,7 @@
     "leagueName": "Primeira Liga",
     "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/614108.png",
-    "searchText": "afonso vieira moreirense primeira liga attacker portugal portugal"
+    "searchText": "afonso vieira moreirense primeira liga attacker portugal"
   },
   {
     "id": 365988,
@@ -10728,6 +10738,16 @@
     "position": "Attacker",
     "photo": "https://media.api-sports.io/football/players/48392.png",
     "searchText": "e. zhegrova juventus serie a attacker italy kosovo"
+  },
+  {
+    "id": 670669,
+    "name": "Ebroni Gnoan",
+    "teamName": "Le Havre",
+    "teamLogo": "https://media.api-sports.io/football/teams/111.png",
+    "leagueName": "Ligue 1",
+    "position": "Attacker",
+    "photo": "https://media.api-sports.io/football/players/670669.png",
+    "searchText": "ebroni gnoan le havre ligue 1 attacker france"
   },
   {
     "id": 636445,
@@ -21348,6 +21368,16 @@
     "position": "Goalkeeper",
     "photo": "https://media.api-sports.io/football/players/601332.png",
     "searchText": "kilian belazzoug rennes ligue 1 goalkeeper france"
+  },
+  {
+    "id": 356237,
+    "name": "Kim Ji-Soo",
+    "teamName": "Brentford",
+    "teamLogo": "https://media.api-sports.io/football/teams/55.png",
+    "leagueName": "Premier League",
+    "position": "Defender",
+    "photo": "https://media.api-sports.io/football/players/356237.png",
+    "searchText": "kim ji-soo brentford premier league defender england korea republic"
   },
   {
     "id": 2897,
@@ -36327,7 +36357,7 @@
     "leagueName": "Primeira Liga",
     "position": "Midfielder",
     "photo": "https://media.api-sports.io/football/players/521169.png",
-    "searchText": "santiago serra estrela primeira liga midfielder portugal"
+    "searchText": "santiago serra estrela primeira liga midfielder portugal portugal"
   },
   {
     "id": 44594,
